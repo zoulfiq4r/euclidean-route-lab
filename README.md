@@ -53,6 +53,22 @@ Run from the project root (`graph26/`) so relative paths to `data/` and `resourc
   java -cp out TestGraphsPW2
   ```
 
+## Visualizations
+
+![Random-9 Optimal Tour](docs/random9_opt.png)
+> **Figure 1a — Random-9 Optimal (298.714):** Exact brute-force tour on the 9-city instance.
+
+![Random-9 Prim's MST](docs/random9_mst.png)
+> **Figure 1b — Random-9 Prim's MST:** Minimum spanning tree built with squared Euclidean weights.
+
+![Random-9 MST Tour](docs/random9_mst_tour.png)
+> **Figure 1c — Random-9 MST Tour (387.452):** Preorder shortcut circuit from the MST.
+
+![berlin52 Nearest Neighbor](docs/berlin52_nn.png)
+> **Figure 2a — `berlin52.tsp` Nearest Neighbor (8980.92):** Greedy heuristic tour.
+
+![berlin52 MST Tour](docs/berlin52_mst_tour.png)
+> **Figure 2b — `berlin52.tsp` MST 2-Approximation (10403.86):** MST-based tour.
 ---
 
 ## Project Files
