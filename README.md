@@ -1,3 +1,7 @@
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Topic](https://img.shields.io/badge/Algorithms-Graph_Theory_%26_TSP-informational?style=flat)
+![Methods](https://img.shields.io/badge/Methods-Exact_%26_Heuristics-blue?style=flat)
+
 # m1TSP2026 — Euclidean Traveling Salesperson Problem
 
 Authors: Zoulficar Kanso, Rami Aiach  
