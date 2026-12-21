@@ -10,3 +10,7 @@ javadoc-check/
 resources/
 *.gv
 *.png
+
+# Keep report screenshots in docs/
+!docs/
+!docs/*.png
