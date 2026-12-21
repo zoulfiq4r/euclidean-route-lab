@@ -1,0 +1,12 @@
+out/
+*.class
+.DS_Store
+Thumbs.db
+
+# Coursework cache, generated outputs, and datasets
+.brud/
+data/
+javadoc-check/
+resources/
+*.gv
+*.png
