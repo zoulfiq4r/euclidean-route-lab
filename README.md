@@ -4,7 +4,8 @@
 
 # m1TSP2026 — Euclidean Traveling Salesperson Problem
 
-Authors: Zoulficar Kanso, Rami Aiach  
+Team: Two contributors
+
 Course: Master 1 Computer Science — Graph Theory (LW3, December 2026)
 
 ## Overview
@@ -13,6 +14,8 @@ Course: Master 1 Computer Science — Graph Theory (LW3, December 2026)
 2. **Nearest Neighbor** (`nearestNeighbourHamiltonianCircuit`) — greedy closest-unvisited city heuristic
 3. **Optimal Tour** (`optimalHamiltonianCircuit`) — exact brute-force search over $(n - 1)!$ permutations
 4. **MST-Based Tour** (`spanTreeBasedHamiltonianCircuit`) — 2-approximation via Prim's Minimum Spanning Tree (`primMinSpanTree`) and preorder traversal
+
+**Team contribution:** Work was shared and responsibilities rotated across the graph library, TSP algorithms, visualization, and tests rather than being assigned to fixed individual owners.
 
 ---
 
@@ -95,4 +98,3 @@ The four files in `src/m1TSP2026/` make up Part 2:
 - `src/utils/GraphViz.java` helps draw graphs.
 - `data/` contains `.tsp` files with city coordinates for Part 2.
 - `resources/` contains `.gv` files used by the Part 1 tests.
-- `Report.pdf` contains the complexity analysis, experimental benchmarks, and GraphViz visualizations.
